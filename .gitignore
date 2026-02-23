@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+
+# Datasets
+chest_xray/
+cifar-10-batches-py/
+
+# Tensors and Models
+data/
+models/
+
+# Results (keep csv and individual metrics, maybe skip plots if too many)
+# results/plots/
+
+# IDE files
+.idea/
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+
+# Logs
+*.log
